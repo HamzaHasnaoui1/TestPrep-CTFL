@@ -9,16 +9,17 @@ LinkedIn: https://www.linkedin.com/in/hamzahasnaoui1/
 
 ENGLISH
 
-TestPrep CTFL is a study aid for the ISTQB Certified Tester Foundation
-Level (CTFL v4.0) exam.
+TestPrep CTFL is a study aid for 7 ISTQB certification exams:
+CTFL v4.0, CT-GenAI, CT-AI v2.0, CTAL-TAE v2.0, CTAL-TM v3.0,
+CTAL-AT v2.0 and CTAL-TA v4.0.
 
 1. Independent project. TestPrep CTFL is not affiliated with, endorsed by
    or sponsored by ISTQB. ISTQB is a registered trademark of the
    International Software Testing Qualifications Board.
 
 2. Original content. The practice questions and study notes are original
-   content written against the publicly available CTFL v4.0 learning
-   objectives. They are not official ISTQB exam questions. Always check the
+   content written against the publicly available ISTQB learning
+   objectives of each syllabus. They are not official ISTQB exam questions. Always check the
    official syllabus before your exam.
 
 3. No guarantee. The software is provided "as is", without warranty of any
@@ -33,8 +34,9 @@ Level (CTFL v4.0) exam.
 
 FRANCAIS
 
-TestPrep CTFL est un outil de revision pour l'examen ISTQB Certified
-Tester Foundation Level (CTFL v4.0).
+TestPrep CTFL est un outil de revision pour 7 examens ISTQB :
+CTFL v4.0, CT-GenAI, CT-AI v2.0, CTAL-TAE v2.0, CTAL-TM v3.0,
+CTAL-AT v2.0 et CTAL-TA v4.0.
 
 1. Projet independant. TestPrep CTFL n'est ni affilie, ni approuve, ni
    sponsorise par l'ISTQB. ISTQB est une marque deposee de l'International
@@ -42,7 +44,7 @@ Tester Foundation Level (CTFL v4.0).
 
 2. Contenu original. Les questions d'entrainement et les fiches de cours
    sont des contenus originaux, rediges a partir des objectifs
-   d'apprentissage publics du CTFL v4.0. Ce ne sont pas des questions
+   d'apprentissage publics de chaque syllabus. Ce ne sont pas des questions
    officielles de l'ISTQB. Verifiez toujours le syllabus officiel avant
    votre examen.
 
